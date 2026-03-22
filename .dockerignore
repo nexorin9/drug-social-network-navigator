@@ -1,0 +1,61 @@
+# Dependencies
+node_modules
+frontend/node_modules
+
+# Build outputs
+dist
+frontend/dist
+build
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage
+frontend/coverage
+*.lcov
+
+# Cache
+.cache
+*.tsbuildinfo
+.rpt2_cache
+
+# Temporary files
+tmp
+temp
+*.tmp
+*.temp
+
+# Git
+.git
+.gitignore
+
+# Documentation (keep for reference but reduce image size)
+*.md
+!README.md
+
+# Docker files (avoid recursion)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Round metadata
+score.json
+discoveries.md

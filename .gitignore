@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Data (keep sample data, exclude runtime data)
+data/*.csv
+data/*.xlsx
+!data/sample*.csv
+!data/样例*.csv
+
+# Build
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+
+# Cache
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+
+# Temporary
+*.tmp
+*.temp
+tmp/
+temp/
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+score.json
+discoveries.md
+progress.txt
